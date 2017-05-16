@@ -3,3 +3,5 @@ multipart.so
 multipart.egg-info
 *.pyc
 *.o
+config.bat
+node_modules
